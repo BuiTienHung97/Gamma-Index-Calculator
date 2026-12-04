@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Tauri build artifacts
+src-tauri/target/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
